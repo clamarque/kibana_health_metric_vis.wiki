@@ -30,4 +30,4 @@ This file contains the logic of the plugin. mainly, everything relies on two fun
 
 ## SOME COMMANDS
 
-* On Windows (Kibana 5.0): bin/kibana-plugin.bat install file://C:/your/repository/name_pluging.zip
+* On Windows (Kibana 5.0): `bin/kibana-plugin.bat install file://C:/your/repository/name_pluging.zip`
