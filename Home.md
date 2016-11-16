@@ -30,5 +30,6 @@ This file contains the logic of the plugin. mainly, everything relies on two fun
 
 ## SOME COMMANDS
 
-* Installe the plugin on Windows (Kibana 5.0.0): `bin/kibana-plugin.bat install file://C:/your/repository/name_pluging.zip`
+* Install the plugin on Windows (Kibana 5.0.0): `bin/kibana-plugin.bat install file://C:/your/repository/name_pluging.zip`
 * Remove the plugin on Windows (Kibana 5.0.0): `bin/kibana-plugin.bat remove name_plugin`
+* List the plugins on Windows (Kibana 5.0.0): `bin/kibana-plugin.bat list`
