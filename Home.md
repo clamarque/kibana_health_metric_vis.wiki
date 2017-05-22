@@ -28,7 +28,7 @@ This file contains the logic of the plugin. mainly, everything relies on two fun
 * getColor: This feature is based on comparisons between the value of the metric and the one defined in the redThreshold and yellowThreshold parameters. If a comparison is true, it returns the associated color (redcolor, yellowColor and GreenColor).
 * getFontColor: this function returns the color (fontColor) if the value of the metric exists.
 
-## SOME COMMANDS
+## Install plugins with Windows
 
 * Install the plugin on Windows (Kibana 5.0.0): `bin/kibana-plugin.bat install file://C:/your/repository/name_pluging.zip`
 * Remove the plugin on Windows (Kibana 5.0.0): `bin/kibana-plugin.bat remove name_plugin`
